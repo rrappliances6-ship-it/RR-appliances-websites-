@@ -1,1 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rrappliances6-ship-it.github.io/RR-appliances-websites-/sitemap.xml
 
